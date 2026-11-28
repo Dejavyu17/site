@@ -1,0 +1,79 @@
+<!doctype html><html lang=ru><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name=theme-color content="#0f0d0b">
+<title>Бородач — барбершоп в Липецке, Советская 43</title>
+<link rel=preconnect href="https://fonts.googleapis.com"><link rel=preconnect href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Manrope:wght@400;500;700&display=swap" rel=stylesheet>
+<style>
+:root{--bg:#0f0d0b;--panel:#191612;--gold:#d2ad6a;--tx:#efe7da;--mut:#b5a993;--bd:#2f2a22;color-scheme:dark}
+*{margin:0;padding:0;box-sizing:border-box}html{background:var(--bg)}body{color:var(--tx);font:400 17px/1.6 Manrope;-webkit-font-smoothing:antialiased;caret-color:var(--gold);touch-action:manipulation}
+::selection{background:var(--gold);color:#0f0d0b}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+h1,h2,h3{font-family:Prata;font-weight:400;text-wrap:balance}
+header{position:absolute;inset:0 0 auto;z-index:3;display:flex;justify-content:space-between;align-items:center;padding:26px 60px}
+.logo{font:24px Prata;letter-spacing:.06em}nav{display:flex;gap:34px;color:var(--mut);font-weight:500}nav a:hover{color:var(--tx)}
+.cta{display:inline-flex;align-items:center;gap:10px;background:var(--gold);color:#17120b;font:700 16px Manrope;padding:15px 28px;border-radius:999px;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
+.cta:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,0,0,.5)}
+.ghost{background:transparent;color:var(--tx);border:1px solid var(--bd)}
+.hero{position:relative;min-height:760px;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:120px 60px 60px;overflow:hidden;background:radial-gradient(70% 80% at 72% 45%,#2a2217 0%,#0f0d0b 70%)}
+#razor{position:absolute;right:0;top:0;width:58%;height:100%;display:block}
+.hero .t{position:relative;z-index:2}
+.hero h1{font-size:76px;line-height:1.02;letter-spacing:-.02em;max-width:11ch}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p{color:var(--mut);font-size:19px;max-width:42ch;margin-top:24px}
+.book{margin-top:36px;background:rgba(25,22,18,.92);border:1px solid var(--bd);border-radius:18px;padding:22px 24px;max-width:540px;box-shadow:0 20px 44px rgba(0,0,0,.45)}
+.book h2{font:700 17px Manrope;margin-bottom:12px}
+.slots{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.slots button{font:500 15px Manrope;color:var(--tx);background:transparent;border:1px solid var(--bd);border-radius:999px;padding:9px 16px;cursor:pointer;font-variant-numeric:tabular-nums}
+.slots button[aria-pressed=true]{background:var(--tx);color:#0f0d0b;border-color:var(--tx)}.slots button:disabled{color:#625a4c;text-decoration:line-through;cursor:not-allowed}
+.rate{position:absolute;right:60px;bottom:48px;z-index:2;text-align:right}.rate b{font:56px Prata;color:var(--gold);display:block;line-height:1}.rate span{color:var(--mut);font-size:15px}
+.price{padding:100px 60px;display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;border-top:1px solid var(--bd)}
+.price h2{font-size:54px;line-height:1.05}.price .side p{color:var(--mut);margin-top:18px;max-width:34ch}
+.price img{width:100%;height:260px;object-fit:cover;border-radius:16px;margin-top:34px}
+dl{display:grid;grid-template-columns:1fr auto;column-gap:24px}dt,dd{padding:20px 0;border-bottom:1px solid var(--bd)}dt{font-size:19px}dt small{display:block;color:var(--mut);font-size:15px}dd{font:24px Prata;color:var(--gold);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.works{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}.works img{width:100%;height:420px;object-fit:cover;display:block;filter:saturate(.85)}
+.rev{padding:110px 60px;display:grid;grid-template-columns:1.3fr 1fr;gap:70px;align-items:start}
+.rev blockquote{font:40px/1.25 Prata}.rev blockquote cite{display:block;font:500 16px Manrope;color:var(--mut);margin-top:24px;font-style:normal}
+.rev ul{list-style:none;display:grid;gap:22px}.rev li{padding:24px;border:1px solid var(--bd);border-radius:16px;color:var(--mut)}.rev li b{display:block;color:var(--tx);font-weight:700;margin-bottom:6px}
+footer{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:60px;border-top:1px solid var(--bd)}footer h2{font-size:44px}footer address{font-style:normal;color:var(--mut);margin-top:8px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(max-width:700px){header{padding:18px 20px}nav{display:none}header .cta{padding:11px 16px;font-size:14px}.hero{grid-template-columns:1fr;padding:96px 20px 40px;min-height:auto;align-items:start}#razor{position:relative;width:100%;height:260px;order:-1;margin:-10px 0 0}.hero h1{font-size:44px}.hero p{font-size:16px}.book{padding:18px}.rate{position:static;text-align:left;margin-top:28px}.rate b{font-size:40px}.price{grid-template-columns:1fr;padding:56px 20px;gap:30px}.price h2{font-size:36px}.works{grid-template-columns:1fr 1fr}.works img{height:220px}.rev{grid-template-columns:1fr;padding:56px 20px;gap:30px}.rev blockquote{font-size:26px}footer{flex-direction:column;align-items:flex-start;padding:36px 20px}footer h2{font-size:30px}}
+</style></head><body>
+<header><a class=logo href="#">Бородач</a><nav aria-label="Разделы"><a href="#ceny">Цены</a><a href="#raboty">Работы</a><a href="#otzyvy">Отзывы</a><a href="#kontakty">Контакты</a></nav><a class=cta href="#zapis">Записаться</a></header>
+<main>
+<section class=hero><canvas id=razor aria-hidden=true></canvas>
+<div class=t><h1>Барберы, которые работают <em>как художники</em></h1>
+<p>Стрижки, борода, камуфляж седины и уход за лицом. Липецк, Советская улица, 43.</p>
+<form class=book id=zapis aria-label="Онлайн-запись"><h2>Сегодня свободно</h2>
+<div class=slots><button type=button disabled>13:00</button><button type=button>15:30</button><button type=button aria-pressed=true>17:00</button><button type=button disabled>18:30</button><button type=button>20:00</button></div>
+<a class=cta href="#">Записаться на 17:00</a></form></div>
+<div class=rate><b>121</b><span>оценка гостей в 2ГИС</span></div></section>
+<section class=price id=ceny><div class=side><h2>Цены без звёздочек</h2><p>Всё как в прайсе. Мастер обсудит форму до того, как возьмёт машинку.</p><img src="img/g05.jpg" alt="Инструменты барбера на рабочем месте" width=600 height=260 loading=lazy></div>
+<dl><dt>Мужская стрижка</dt><dd>от 1 400 ₽</dd><dt>Камуфляж головы и бороды<small>тонирование седины</small></dt><dd>1 800 ₽</dd><dt>Премиальный уход за лицом</dt><dd>1 500 ₽</dd><dt>Моделирование бороды шейвером</dt><dd>800 ₽</dd><dt>Тонирование бороды</dt><dd>800 ₽</dd><dt>Коррекция бровей</dt><dd>300 ₽</dd><dt>Горячий воск<small>одна зона</small></dt><dd>300 ₽</dd></dl></section>
+<section class=works id=raboty aria-label="Работы мастеров"><img src="img/g00.jpg" alt="Борода и стрижка после мастера" width=360 height=420 loading=lazy><img src="img/g03.jpg" alt="Кудрявый верх с фейдом" width=360 height=420 loading=lazy><img src="img/g06.jpg" alt="Фейд с выбритой линией" width=360 height=420 loading=lazy><img src="img/g09.jpg" alt="Довольный гость на фоне росписи на стене" width=360 height=420 loading=lazy></section>
+<section class=rev id=otzyvy><blockquote>«Барберы в этом месте не просто парикмахеры, а художники»<cite>Гость, ходил к стажёру Ивану. Отзыв в 2ГИС</cite></blockquote>
+<ul><li><b>Атмосфера</b>«Очень классное и атмосферное место! Стильный интерьер и замечательные мастера, приветливые и профессиональные»</li><li><b>Мастер Игнат</b>«Уже несколько лет хожу и ни разу не разочаровался»</li><li><b>Мастер Ислам</b>«Очень лютая атмосфера, отдельный респект»</li></ul></section>
+</main>
+<footer id=kontakty><div><h2>Липецк, Советская, 43</h2><address>1 этаж · оплата по QR · Wi-Fi</address></div><a class=cta href="#zapis">Выбрать время</a></footer>
+<script type=importmap>{"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.170.0/examples/jsm/"}}</script>
+<script type=module>
+import * as THREE from 'three';import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+const c=document.getElementById('razor'),r=new THREE.WebGLRenderer({canvas:c,antialias:true,alpha:true});
+r.setPixelRatio(Math.min(devicePixelRatio,2));r.toneMapping=THREE.ACESFilmicToneMapping;r.outputColorSpace=THREE.SRGBColorSpace;
+const s=new THREE.Scene(),cam=new THREE.PerspectiveCamera(30,1,.1,100);cam.position.set(0,0,9);
+s.environment=new THREE.PMREMGenerator(r).fromScene(new RoomEnvironment(),.04).texture;
+const k=new THREE.DirectionalLight(0xffd9a0,2.2);k.position.set(-3,4,5);s.add(k);
+const g=new THREE.Group();s.add(g);
+const steel=new THREE.MeshPhysicalMaterial({color:0xf4f1ea,metalness:1,roughness:.07,envMapIntensity:1.4});
+const brass=new THREE.MeshStandardMaterial({color:0xd2ad6a,metalness:1,roughness:.22});
+const wood=new THREE.MeshPhysicalMaterial({color:0x2b160b,metalness:0,roughness:.4,clearcoat:1,clearcoatRoughness:.12,envMapIntensity:.35});
+const bl=new THREE.Shape();bl.moveTo(0,-.05);bl.lineTo(3.2,-.32);bl.quadraticCurveTo(3.75,-.3,3.7,.25);bl.lineTo(3.6,.55);bl.quadraticCurveTo(3.5,.68,3.15,.66);bl.lineTo(0,.5);bl.lineTo(0,-.05);
+const blade=new THREE.Mesh(new THREE.ExtrudeGeometry(bl,{depth:.04,bevelEnabled:true,bevelThickness:.02,bevelSize:.02,bevelSegments:3,curveSegments:32}),steel);g.add(blade);
+const tang=new THREE.Mesh(new THREE.BoxGeometry(.7,.42,.06),brass);tang.position.set(-.3,.22,.02);g.add(tang);
+const hs=new THREE.Shape();hs.moveTo(0,-.26);hs.lineTo(3.6,-.2);hs.quadraticCurveTo(4.05,0,3.6,.2);hs.lineTo(0,.26);hs.quadraticCurveTo(-.22,0,0,-.26);
+const handle=new THREE.Mesh(new THREE.ExtrudeGeometry(hs,{depth:.12,bevelEnabled:true,bevelThickness:.05,bevelSize:.05,bevelSegments:5,curveSegments:32}),wood);
+handle.rotation.z=Math.PI;handle.position.set(-.45,.22,-.15);g.add(handle);
+for(const x of[-.55,-3.9]){const pin=new THREE.Mesh(new THREE.CylinderGeometry(.07,.07,.36,32),brass);pin.rotation.x=Math.PI/2;pin.position.set(x,.22,-.06);g.add(pin)}
+const box=new THREE.Box3().setFromObject(g),ctr=box.getCenter(new THREE.Vector3());g.children.forEach(m=>m.position.sub(ctr));
+g.scale.setScalar(.6);g.position.x=-.7;g.rotation.set(.45,-.4,.42);
+function size(){const w=c.clientWidth,h=c.clientHeight;r.setSize(w,h,false);cam.aspect=w/h;cam.position.z=w<500?11:9;cam.updateProjectionMatrix();}size();addEventListener('resize',size);
+let mx=0,my=0;addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches,t0=performance.now();
+function f(t){const e=(t-t0)/1000;g.rotation.y=-.4+Math.sin(e*.5)*.3+mx*.4;g.rotation.x=.45+my*.25;g.position.y=Math.sin(e*.8)*.08;r.render(s,cam);if(!still)requestAnimationFrame(f)}requestAnimationFrame(f);
+</script></body></html>

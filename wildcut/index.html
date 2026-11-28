@@ -1,0 +1,78 @@
+<!doctype html><html lang=ru><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name=theme-color content="#e9ece8">
+<title>Wildcut — барбершоп в Чебоксарах, проспект Ленина 31</title>
+<link rel=preconnect href="https://fonts.googleapis.com"><link rel=preconnect href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik+Mono+One&family=Golos+Text:wght@400;500;700&display=swap" rel=stylesheet>
+<style>
+:root{--bg:#e9ece8;--ink:#1b1712;--mus:#e0ad3d;--mut:#4f544c;--bd:#cfd4cc;--card:#f7f8f5}
+*{margin:0;padding:0;box-sizing:border-box}html{background:var(--bg)}body{color:var(--ink);font:400 17px/1.6 "Golos Text";-webkit-font-smoothing:antialiased;caret-color:var(--ink);touch-action:manipulation}
+::selection{background:var(--ink);color:var(--mus)}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+h1,h2,h3{font-family:"Rubik Mono One";font-weight:400;text-wrap:balance;letter-spacing:-.02em;text-transform:uppercase}
+header{display:flex;justify-content:space-between;align-items:center;padding:24px 56px}
+.logo{font:22px "Rubik Mono One"}nav{display:flex;gap:30px;font-weight:500;color:var(--mut)}nav a:hover{color:var(--ink)}
+.cta{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:var(--bg);font:700 16px "Golos Text";padding:15px 26px;border-radius:12px;transition:transform .2s cubic-bezier(.2,.8,.2,1),box-shadow .2s}
+.cta:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(27,23,18,.25)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:20px;padding:30px 56px 70px;align-items:center}
+.hero h1{font-size:68px;line-height:1.02}.hero h1 mark{background:var(--mus);color:var(--ink);padding:0 .12em;border-radius:8px}
+.hero p{max-width:46ch;margin-top:22px;font-size:19px;color:var(--mut)}
+.award{position:relative;height:520px;border-radius:28px;background:var(--ink);overflow:hidden}
+#cup{width:100%;height:100%;display:block}
+.award figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 28px;background:linear-gradient(transparent,#1b1712 45%);color:#f4ecdc;display:flex;justify-content:space-between;align-items:end;gap:16px}
+.award b{font:26px/1.1 "Rubik Mono One";color:var(--mus);text-transform:uppercase}.award span{color:#c9cdc4;font-size:15px;text-align:right}
+.book{margin-top:34px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.book fieldset{border:0;display:flex;gap:8px;flex-wrap:wrap}.book legend{font-weight:700;margin-bottom:10px;width:100%}
+.book button{font:500 15px "Golos Text";background:var(--card);border:1px solid var(--bd);color:var(--ink);border-radius:10px;padding:10px 15px;cursor:pointer;font-variant-numeric:tabular-nums}
+.book button[aria-pressed=true]{background:var(--mus);border-color:var(--mus)}.book button:disabled{color:#a59a86;text-decoration:line-through;cursor:not-allowed}
+.duo{margin:0 56px;border-radius:28px;background:var(--mus);display:grid;grid-template-columns:1fr 1fr;overflow:hidden}
+.duo .t{padding:64px 56px}.duo h2{font-size:48px;line-height:1.05}.duo p{margin-top:18px;max-width:40ch;font-size:18px}
+.duo .pr{font:44px "Rubik Mono One";margin-top:26px;display:block;font-variant-numeric:tabular-nums}
+.duo .ph{display:grid;grid-template-columns:1fr 1fr}.duo img{width:100%;height:100%;min-height:420px;object-fit:cover;display:block}
+.menu{padding:100px 56px;display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}
+.menu h2{font-size:42px}.menu .note{color:var(--mut);margin-top:16px;max-width:32ch}
+dl{display:grid;grid-template-columns:1fr auto}dt,dd{padding:18px 0;border-bottom:1px solid var(--bd);font-size:19px}dd{font-weight:700;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.place{padding:0 56px 100px;display:grid;grid-template-columns:1.2fr 1fr;gap:24px}
+.place img{width:100%;height:440px;object-fit:cover;border-radius:28px;display:block}
+.place .q{background:var(--card);border:1px solid var(--bd);border-radius:28px;padding:44px;display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+.place blockquote{font-size:24px;line-height:1.4;font-weight:500}.place cite{color:var(--mut);font-style:normal;display:block;margin-top:14px;font-size:16px}
+footer{background:var(--ink);color:var(--bg);display:flex;justify-content:space-between;align-items:center;gap:24px;padding:56px}
+footer h2{font-size:34px}footer address{font-style:normal;color:#c9cdc4;margin-top:10px}footer .cta{background:var(--mus);color:var(--ink)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(max-width:700px){header{padding:16px 20px}nav{display:none}header .cta{padding:11px 15px;font-size:14px}.hero{grid-template-columns:1fr;padding:10px 20px 40px}.hero h1{font-size:34px}.hero p{font-size:16px}.award{height:320px;order:-1}.award b{font-size:18px}.duo{margin:0 20px;grid-template-columns:1fr}.duo .t{padding:36px 24px}.duo h2{font-size:30px}.duo .pr{font-size:30px}.duo img{min-height:220px}.menu{grid-template-columns:1fr;padding:56px 20px;gap:24px}.menu h2{font-size:30px}.place{grid-template-columns:1fr;padding:0 20px 56px}.place img{height:280px}.place .q{padding:28px}footer{flex-direction:column;align-items:flex-start;padding:36px 20px}footer h2{font-size:24px}}
+</style></head><body>
+<header><a class=logo href="#" translate=no>Wildcut</a><nav aria-label="Разделы"><a href="#papa">Папа и сын</a><a href="#ceny">Цены</a><a href="#mesto">Студия</a><a href="#kontakty">Контакты</a></nav><a class=cta href="#zapis">Записаться</a></header>
+<main>
+<section class=hero><div><h1>Стрижка, ради которой <mark>возвращаются</mark></h1>
+<p>Барбершоп в центре Чебоксар. Стрижки, борода, детские стрижки и кофе, пока ждёте. Проспект Ленина, 31.</p>
+<form class=book id=zapis aria-label="Онлайн-запись"><fieldset><legend>Свободно сегодня</legend><button type=button disabled>12:00</button><button type=button>14:00</button><button type=button aria-pressed=true>17:30</button><button type=button disabled>19:00</button><button type=button>20:30</button></fieldset><a class=cta href="#">Записаться на 17:30</a></form></div>
+<figure class=award><canvas id=cup aria-hidden=true></canvas><figcaption><b>Лучший барбершоп 2026</b><span>отметка 2ГИС<br>109 оценок, 4.9</span></figcaption></figure></section>
+<section class=duo id=papa><div class=t><h2>Папа и сын в одно кресло по очереди</h2><p>«Уже который раз приходим с сыном к Александру. Он не просто классно стрижёт, а ещё и умеет найти подход к ребёнку»</p><span class=pr>2 000 ₽</span></div>
+<div class=ph><img src="img/g02.jpg" alt="Мальчик на стрижке в Wildcut" width=360 height=420 loading=lazy><img src="img/g00.jpg" alt="Мужской фейд после стрижки" width=360 height=420 loading=lazy></div></section>
+<section class=menu id=ceny><div><h2>Цены</h2><p class=note>Чай и кофе входят в любую услугу. Оплата по QR.</p></div>
+<dl><dt>Мужская стрижка</dt><dd>1 000 ₽</dd><dt>Стрижка налысо</dt><dd>900 ₽</dd><dt>Оформление бороды и усов</dt><dd>1 800 ₽</dd><dt>Папа + сын</dt><dd>2 000 ₽</dd><dt>Скраб</dt><dd>1 000 ₽</dd><dt>Восковая депиляция</dt><dd>500 ₽</dd></dl></section>
+<section class=place id=mesto><img src="img/g09.jpg" alt="Зал барбершопа Wildcut" width=700 height=440 loading=lazy>
+<div class=q><div><blockquote>«Пришёл первый раз, очень уютно, барбер мастер своего дела. Кофе тоже очень вкусный»</blockquote><cite>Гость Wildcut, 2ГИС</cite></div>
+<div><blockquote>«Спасибо барберу за красивые стрижки и очень приятное обслуживание, Олег супер»</blockquote><cite>Вероника, 2ГИС</cite></div></div></section>
+</main>
+<footer id=kontakty><div><h2>Чебоксары, Ленина 31</h2><address>Помещение 6, 1 этаж · вход с коляской</address></div><a class=cta href="#zapis">Выбрать время</a></footer>
+<script type=importmap>{"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.170.0/examples/jsm/"}}</script>
+<script type=module>
+import * as THREE from 'three';import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+const c=document.getElementById('cup'),r=new THREE.WebGLRenderer({canvas:c,antialias:true});
+r.setPixelRatio(Math.min(devicePixelRatio,2));r.toneMapping=THREE.ACESFilmicToneMapping;r.outputColorSpace=THREE.SRGBColorSpace;r.setClearColor(0x1b1712);
+const s=new THREE.Scene(),cam=new THREE.PerspectiveCamera(32,1,.1,100);cam.position.set(0,.6,9);cam.lookAt(0,.5,0);
+s.environment=new THREE.PMREMGenerator(r).fromScene(new RoomEnvironment(),.04).texture;
+const k=new THREE.DirectionalLight(0xfff0d0,2.5);k.position.set(3,5,4);s.add(k);
+const gold=new THREE.MeshPhysicalMaterial({color:0xe0ad3d,metalness:1,roughness:.2,clearcoat:.4});
+const dark=new THREE.MeshStandardMaterial({color:0x2a241c,roughness:.5,metalness:.2});
+const g=new THREE.Group();s.add(g);
+const P=[[0,-1.9],[1.15,-1.9],[1.15,-1.55],[.45,-1.4],[.28,-.9],[.22,-.3],[.35,-.05],[.9,.25],[1.25,.9],[1.4,1.8],[1.32,1.8],[1.15,.98],[.8,.42],[0,.3]].map(p=>new THREE.Vector2(p[0],p[1]));
+const cup=new THREE.Mesh(new THREE.LatheGeometry(P,96),gold);g.add(cup);
+const base=new THREE.Mesh(new THREE.CylinderGeometry(1.35,1.45,.55,64),dark);base.position.y=-2.17;g.add(base);
+for(const sx of[-1,1]){const h=new THREE.Mesh(new THREE.TorusGeometry(.48,.08,24,64,Math.PI*1.15),gold);h.position.set(sx*1.3,1.05,0);h.rotation.z=sx>0?-Math.PI*.55:Math.PI*1.55;if(sx<0)h.rotation.y=Math.PI;g.add(h)}
+const star=new THREE.Shape();for(let i=0;i<10;i++){const a=Math.PI/2+i*Math.PI/5,rr=i%2?.13:.32;star[i?'lineTo':'moveTo'](Math.cos(a)*rr,Math.sin(a)*rr)}
+const st=new THREE.Mesh(new THREE.ExtrudeGeometry(star,{depth:.06,bevelEnabled:true,bevelSize:.02,bevelThickness:.02,bevelSegments:2}),new THREE.MeshStandardMaterial({color:0x1b1712,metalness:.6,roughness:.3}));st.position.set(0,1.05,1.1);st.rotation.x=-.12;g.add(st);
+g.position.y=.95;g.scale.setScalar(.72);
+function size(){const w=c.clientWidth,h=c.clientHeight;r.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()}size();addEventListener('resize',size);
+let mx=0;addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5});
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches,t0=performance.now();
+function f(t){const e=(t-t0)/1000;g.rotation.y=-.35+e*.35+mx*.6;st.position.x=0;r.render(s,cam);if(!still)requestAnimationFrame(f)}requestAnimationFrame(f);
+</script></body></html>
