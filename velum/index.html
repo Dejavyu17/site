@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Velum — пептиды с паспортом каждой партии</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0B1A3E;--cobalt:#1262F4;--slate:#66758D;--paper:#F4F6FA;--grid:#DCE3EE;--ink2:#3A4A66;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:Geologica,system-ui,sans-serif;color:var(--navy);background:var(--paper);font-weight:400;line-height:1.5}
+::selection{background:var(--cobalt);color:#fff}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--cobalt);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1320px;margin:0 auto;padding:0 40px}
+header{display:flex;align-items:center;gap:40px;padding:22px 0}
+header img{height:30px;display:block}
+nav{display:flex;gap:28px;font-size:15px;color:var(--ink2)}
+nav a:hover{color:var(--cobalt)}
+.hx{margin-left:auto;display:flex;align-items:center;gap:12px}
+.srch{display:flex;align-items:center;gap:8px;border:1px solid var(--grid);background:#fff;border-radius:999px;padding:9px 16px;width:240px;color:var(--slate);font:inherit;font-size:14px}
+.srch input{border:0;outline:0;font:inherit;width:100%;background:none;color:var(--navy)}
+.ib{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--grid);background:#fff;color:var(--navy);cursor:pointer}
+.ib:hover{border-color:var(--cobalt);color:var(--cobalt)}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:20px;align-items:center;padding:12px 0 0;min-height:calc(100svh - 86px - 250px)}
+h1{font-weight:300;font-size:clamp(40px,4.6vw,68px);line-height:1.02;letter-spacing:-.035em;text-wrap:balance;max-width:11ch}
+h1 b{font-weight:600}
+.lead{margin-top:22px;font-size:18px;color:var(--ink2);max-width:46ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 26px;border-radius:999px;font-weight:500;font-size:16px;border:1px solid transparent;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.p{background:var(--navy);color:#fff}.p:hover{background:var(--cobalt)}
+.s{border-color:var(--navy);color:var(--navy);background:transparent}.s:hover{border-color:var(--cobalt);color:var(--cobalt)}
+.btn small{font-weight:400;opacity:.7;font-size:13px}
+.facts{display:flex;gap:36px;margin-top:34px;font-size:14px;color:var(--slate)}
+.facts b{display:block;color:var(--navy);font-weight:500;font-size:15px}
+.art{position:relative;height:100%;min-height:380px}
+.art img{position:absolute;inset:0 -30px -30px 0;width:calc(100% + 30px);height:calc(100% + 30px);object-fit:contain;object-position:center bottom;filter:drop-shadow(0 30px 40px rgba(11,26,62,.18))}
+/* chromatogram */
+.coa{position:relative;z-index:1;margin-top:0;background:#fff;border-radius:28px 28px 0 0;box-shadow:0 -20px 60px rgba(11,26,62,.06);padding:26px 40px 26px;display:grid;grid-template-columns:270px 1fr;gap:40px}
+.coa h2{font-weight:500;font-size:22px;letter-spacing:-.01em;line-height:1.2}
+.coa p{font-size:14px;color:var(--slate);margin-top:8px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.tabs button{font:inherit;font-size:14px;padding:8px 14px;border-radius:999px;border:1px solid var(--grid);background:#fff;color:var(--ink2);cursor:pointer}
+.tabs button:hover{border-color:var(--cobalt)}
+.tabs button[aria-selected=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.chart{position:relative}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.g line{stroke:var(--grid);stroke-width:1}
+.ax text,.pk text{font-family:"JetBrains Mono",monospace;font-size:11px;fill:var(--slate)}
+#tr{fill:none;stroke:var(--cobalt);stroke-width:2;stroke-linejoin:round}
+#ar{fill:url(#fa)}
+.pk .v{font-family:Geologica;font-size:30px;font-weight:500;fill:var(--navy)}
+.meta{display:flex;flex-wrap:wrap;gap:10px 36px;margin-top:14px;font-size:14px;color:var(--slate);align-items:center}
+.meta b{color:var(--navy);font-weight:500;font-family:"JetBrains Mono",monospace;font-size:13px}
+.meta a{margin-left:auto;color:var(--cobalt);font-weight:500;text-decoration:underline;text-underline-offset:4px}
+.price{color:var(--navy);font-weight:500}
+@media (max-width:1000px){
+ nav,.srch{display:none}
+ .wrap{padding:0 20px}
+ .hero{grid-template-columns:1fr;padding-top:16px}
+ .hero{min-height:0}
+ .art{min-height:0;height:240px;order:-1}
+ .art img{inset:0;width:100%;height:100%}
+ h1{font-size:38px}
+ .facts{gap:22px;flex-wrap:wrap}
+ .coa{grid-template-columns:1fr;padding:24px 20px;gap:20px;border-radius:22px 22px 0 0}
+ .meta a{margin-left:0}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+ <a href="#" aria-label="Velum — на главную"><img src="velum-logo.svg" alt="Velum Peptides"></a>
+ <nav aria-label="Основное меню"><a href="#">Каталог</a><a href="#">Подбор</a><a href="#">Калькулятор</a><a href="#">Анализы</a><a href="#">Опт</a></nav>
+ <div class="hx">
+  <label class="srch"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" placeholder="BPC-157, NAD+…" aria-label="Поиск по каталогу"></label>
+  <a class="ib" href="#" aria-label="Связаться в мессенджере"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg></a>
+  <a class="ib" href="#" aria-label="Корзина"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 4h2l2.4 11.2a1 1 0 0 0 1 .8h8.9a1 1 0 0 0 1-.8L20 8H6"/><circle cx="9" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg></a>
+ </div>
+</header>
+
+<section class="hero">
+ <div>
+  <h1>Чистоту каждой партии <b>видно до покупки</b></h1>
+  <p class="lead">Лиофилизаты, спреи и картриджи с GMP-фабрики в Китае. К каждой партии прикладываем анализ из независимой лаборатории: смотрите хроматограмму, а не обещания.</p>
+  <div class="cta">
+   <a class="btn p" href="#">Перейти в каталог</a>
+   <a class="btn s" href="#">Подобрать пептид <small>4 вопроса</small></a>
+  </div>
+  <div class="facts">
+   <div><b>80+ пептидов</b>лиофилизаты, спреи, картриджи</div>
+   <div><b>2 лаборатории</b>Janoshik и Kovera Labs</div>
+   <div><b>Кешбэк 30%</b>на следующий заказ</div>
+  </div>
+ </div>
+ <div class="art"><img src="hero-transparent.png" alt="Упаковка и флакон Velum Peptides" width="1448" height="1086"></div>
+</section>
+
+<section class="coa" aria-labelledby="coa-h">
+ <div>
+  <h2 id="coa-h">Анализ партии, которая сейчас на складе</h2>
+  <p>Выберите пептид: покажем результат ВЭЖХ и номер отчёта лаборатории.</p>
+  <div class="tabs" role="tablist" aria-label="Пептиды" id="tabs"></div>
+ </div>
+ <div class="chart">
+  <svg viewBox="0 0 900 180" role="img" aria-labelledby="ch-d">
+   <desc id="ch-d">Хроматограмма ВЭЖХ выбранного пептида</desc>
+   <defs><linearGradient id="fa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1262F4" stop-opacity=".16"/><stop offset="1" stop-color="#1262F4" stop-opacity="0"/></linearGradient></defs>
+   <g class="g" id="g"></g>
+   <path id="ar"/><path id="tr"/>
+   <g class="ax" id="ax"></g>
+   <g class="pk" id="pk"><line id="pl" stroke="#0B1A3E" stroke-dasharray="3 4"/><text id="pv" class="v"></text><text id="pn"></text></g>
+  </svg>
+  <div class="meta" aria-live="polite">
+   <span>Отчёт <b id="mr"></b></span><span>Партия <b id="mb"></b></span><span class="price" id="mp"></span>
+   <a href="#" id="ml">Открыть паспорт (COA)</a>
+  </div>
+ </div>
+</section>
+</div>
+<script>
+const P=[
+ ['BPC-157','10 мг',2650,99.7,7.4,'Janoshik № 114140','VL-2611-B7'],
+ ['Epitalon','10 мг',1740,99.4,5.9,'Kovera № E318A2','VL-2610-E2'],
+ ['TB-500','10 мг',1950,99.1,9.1,'Janoshik № 113872','VL-2611-T5'],
+ ['GHK-Cu','50 мг',1920,99.2,4.6,'Kovera № G104C9','VL-2609-G1'],
+ ['NAD+','500 мг',5380,99.5,3.8,'Janoshik № 114021','VL-2611-N3']
+];
+const W=900,H=180,L=34,R=890,T=14,B=150,X=t=>L+(t/12)*(R-L);
+const g=document.getElementById('g'),ax=document.getElementById('ax'),tabs=document.getElementById('tabs');
+let gs='',as='';
+for(let i=0;i<=12;i++){gs+=`<line x1="${X(i)}" y1="${T}" x2="${X(i)}" y2="${B}"/>`; if(i%2==0&&i<12) as+=`<text x="${X(i)}" y="${B+20}" text-anchor="middle">${i}</text>`}
+for(let j=0;j<=4;j++){const y=T+j*(B-T)/4;gs+=`<line x1="${L}" y1="${y}" x2="${R}" y2="${y}"/>`}
+g.innerHTML=gs;ax.innerHTML=as+`<text x="${R}" y="${B+20}" text-anchor="end">мин</text>`;
+function seed(s){return()=>{s=(s*16807)%2147483647;return s/2147483647}}
+function trace(p,k){
+ const r=seed(k*977+13),imp=[[p[4]-1.6,.035],[p[4]+1.3,.02],[p[4]+3.2,.012]];
+ let d='';
+ for(let i=0;i<=360;i++){const t=i/30;let y=.012*Math.sin(t*7+k)+.006*(r()-.5);
+  y+=Math.exp(-((t-p[4])**2)/(2*.07**2));
+  imp.forEach(([c,a])=>y+=a*Math.exp(-((t-c)**2)/(2*.09**2)));
+  d+=(i?'L':'M')+X(t).toFixed(1)+' '+(B-6-y*(B-T-34)).toFixed(1)}
+ return d}
+const tr=document.getElementById('tr'),ar=document.getElementById('ar'),rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function show(k){
+ const p=P[k];[...tabs.children].forEach((b,i)=>{b.setAttribute('aria-selected',i===k);b.tabIndex=i===k?0:-1});
+ const d=trace(p,k);tr.setAttribute('d',d);ar.setAttribute('d',d+`L${R} ${B}L${L} ${B}Z`);
+ const x=X(p[4]),y=T+30;
+ const pl=document.getElementById('pl');pl.setAttribute('x1',x);pl.setAttribute('x2',x);pl.setAttribute('y1',y-24);pl.setAttribute('y2',y+6);
+ const right=x>R-200,anc=right?'end':'start',dx=right?-12:12;
+ const pv=document.getElementById('pv'),pn=document.getElementById('pn');
+ pv.setAttribute('x',x+dx);pv.setAttribute('y',y-4);pv.setAttribute('text-anchor',anc);pv.textContent=String(p[3]).replace('.',',')+' %';
+ pn.setAttribute('x',x+dx);pn.setAttribute('y',y+14);pn.setAttribute('text-anchor',anc);pn.textContent=p[0]+', пик на '+String(p[4]).replace('.',',')+' мин';
+ document.getElementById('mr').textContent=p[5];document.getElementById('mb').textContent=p[6];
+ document.getElementById('mp').textContent=p[0]+', '+p[1]+' — '+p[2].toLocaleString('ru-RU')+' ₽';
+ document.getElementById('ml').setAttribute('aria-label','Открыть паспорт качества '+p[0]);
+ if(!rm){const n=tr.getTotalLength();tr.style.transition='none';tr.style.strokeDasharray=n;tr.style.strokeDashoffset=n;ar.style.opacity=0;
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{tr.style.transition='stroke-dashoffset 1.1s cubic-bezier(.16,1,.3,1)';tr.style.strokeDashoffset=0;ar.style.transition='opacity .6s .5s';ar.style.opacity=1}))}
+}
+P.forEach((p,i)=>{const b=document.createElement('button');b.type='button';b.role='tab';b.textContent=p[0];b.onclick=()=>show(i);tabs.appendChild(b)});
+tabs.addEventListener('keydown',e=>{const bs=[...tabs.children],i=bs.indexOf(document.activeElement);if(i<0)return;
+ let n=e.key==='ArrowRight'?i+1:e.key==='ArrowLeft'?i-1:null;if(n===null)return;n=(n+bs.length)%bs.length;bs[n].focus();show(n);e.preventDefault()});
+show(0);
+</script>
+</body>
+</html>
